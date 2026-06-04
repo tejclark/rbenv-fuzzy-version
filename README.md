@@ -28,7 +28,7 @@ Matching rules:
 Clone into rbenv's `plugins` directory:
 
 ```sh
-git clone https://github.com/tomclark/rbenv-fuzzy-version.git \
+git clone https://github.com/tejclark/rbenv-fuzzy-version.git \
   "$(rbenv root)/plugins/rbenv-fuzzy-version"
 ```
 
